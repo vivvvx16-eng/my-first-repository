@@ -1,0 +1,14 @@
+name: Hello GitHub Actions
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display message
+        run: echo "Hello! My first GitHub Actions workflow works!"
