@@ -1,17 +1,24 @@
-# my-first-repository
-Мій перший репозиторій для лабораторних робіт
 # My First Repository
 
-Це мій перший репозиторій на GitHub.
+This repository was created as part of Laboratory Work 1.
 
-## Мета
+## About
 
-Ознайомлення з платформою GitHub та основами роботи з репозиторіями.
+The purpose of this laboratory work is to learn
+how to use GitHub and Git.
 
-## Автор
+## Completed Tasks
 
-Veronika Murashko
+- GitHub account registration.
+- GitHub profile configuration.
+- SSH key generation and configuration.
+- Git configuration.
+- Repository creation.
+- README.md creation.
+- Two-factor authentication setup.
+- Introduction to GitHub Actions and GitHub Pages.
 
-## Навчальна дисципліна
+## Technologies
 
-Системне програмування та адміністрування операційних систем.
+- Git
+- GitHub
